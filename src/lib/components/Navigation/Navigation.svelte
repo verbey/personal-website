@@ -26,7 +26,7 @@
         flex-direction: row;
         align-items: center;
         justify-content: safe center;
-        overflow-x: scroll;
+        overflow-x: auto;
         gap: 1rem;
         background: var(--secondary);
         position: sticky;

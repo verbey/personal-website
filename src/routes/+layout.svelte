@@ -28,6 +28,8 @@
 			--primary: #ffad9d;
 			--secondary: #d8d6cf;
 			--accent: #c71b00;
+			--scrollbar-thumb: rgba(0, 0, 0, 0.3);
+			--scrollbar-track: transparent;
 		}
 
 		@media (prefers-color-scheme: dark) {
@@ -86,7 +88,7 @@
 		}
 
 		pre {
-			overflow-x: scroll;
+			overflow-x: auto;
 			margin: 0;
 		}
 

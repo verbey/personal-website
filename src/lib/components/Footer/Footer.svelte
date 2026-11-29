@@ -19,7 +19,7 @@
         gap: 1rem;
         justify-content: space-between;
         align-items: center;
-        overflow-x: scroll;
+        overflow-x: auto;
     }
 
     .footerText {
