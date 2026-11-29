@@ -1,26 +1,24 @@
 <script lang="ts">
-    import type { Component } from "svelte";
     import type { ArchiveEntry } from "#lib/types/ArchiveEntry.js";
     import TableOfContents from "#lib/components/TableOfContents/TableOfContents.svelte";
+    import { posts } from "virtual:archive-entries";
 
     let { data }: { data: { entry: ArchiveEntry } } = $props();
 
-    const posts = import.meta.glob("/src/content/entries/*.md", {
-        eager: true,
-    }) as Record<string, { default: Component }>;
-    let Post = $derived(
-        posts[`/src/content/entries/${data.entry.slug}.md`]?.default,
-    );
+    let Post = $derived(posts[data.entry.slug]);
 </script>
 
 <svelte:head>
     <title>{data.entry.frontmatter.title}</title>
+    {#if data.entry.frontmatter["rss-club"] === true}
+        <meta name="robots" content="noindex" />
+    {/if}
 </svelte:head>
 
 <article class="entry">
     <header class="entryHeader">
         <h1>{data.entry.frontmatter.title}</h1>
-        <time datetime={data.entry.frontmatter.date}>
+        <time datetime={new Date(data.entry.frontmatter.date).toISOString()}>
             Published on {new Date(data.entry.frontmatter.date).toDateString()}.
         </time>
     </header>

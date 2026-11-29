@@ -13,7 +13,7 @@ const escapeXml = (value: string): string =>
 export const prerender = true;
 
 export const GET = async () => {
-    const entries = await getArchiveEntries();
+    const entries = await getArchiveEntries({ includeRssClub: true });
     const items = entries
         .map((entry) => {
             const link = `${siteUrl}/archive/${encodeURIComponent(entry.slug)}`;

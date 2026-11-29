@@ -3,8 +3,13 @@ import { getArchiveEntries } from "#lib/server/entries.js";
 
 export const prerender = true;
 
+export const entries = async () => {
+    const archiveEntries = await getArchiveEntries({ includeRssClub: true });
+    return archiveEntries.map((entry) => ({ slug: entry.slug }));
+};
+
 export const load = async ({ params }) => {
-    const entry = (await getArchiveEntries()).find(
+    const entry = (await getArchiveEntries({ includeRssClub: true })).find(
         (archiveEntry) => archiveEntry.slug === params.slug,
     );
 
