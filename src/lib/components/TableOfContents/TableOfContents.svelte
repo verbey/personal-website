@@ -56,9 +56,10 @@
     }
 
     ul {
+        margin-top: 0.5rem;
         display: flex;
         flex-direction: column;
-        gap: 0.35rem;
+        gap: 0.5rem;
         padding-left: 0;
     }
 
@@ -98,7 +99,7 @@
 
     li :global(a) {
         display: inline-block;
-        padding: 0.2rem 0;
+        padding: 0 2px;
         color: var(--text);
         text-decoration: none;
         transition:
