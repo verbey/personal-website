@@ -1,11 +1,11 @@
 <script lang="ts">
-    let { src, alt, caption, width, height } = $props<{
+    let { src, alt, caption, width, height }: {
         src: string;
         alt: string;
         caption?: string;
         width?: number;
         height?: number;
-    }>();
+    } = $props();
 </script>
 
 {#if caption}

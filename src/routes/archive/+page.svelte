@@ -1,7 +1,7 @@
 <script lang="ts">
     import type { ArchiveEntry } from "#lib/types/ArchiveEntry.js";
     import Link from "#lib/components/elements/Link.svelte";
-    let { data } = $props<{ data: { archiveEntries: ArchiveEntry[] } }>();
+    let { data }: { data: { archiveEntries: ArchiveEntry[] } } = $props();
 
     type YearGroup = {
         year: number;

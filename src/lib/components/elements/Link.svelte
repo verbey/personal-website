@@ -6,11 +6,12 @@
         class: className,
         children,
         ...attributes
-    } = $props<{
+    }: {
         href: string;
         class?: string;
         children: Snippet;
-    }>();
+        [key: string]: unknown;
+    } = $props();
 
     function randomValue(): number {
         return Number.parseInt(

@@ -2,7 +2,7 @@
     import type { TOCEntry } from "#lib/types/TOCEntry.js";
     import Link from "#lib/components/elements/Link.svelte";
 
-    let { entries } = $props<{ entries: TOCEntry[] }>();
+    let { entries }: { entries: TOCEntry[] } = $props();
 </script>
 
 {#if entries.length > 0}

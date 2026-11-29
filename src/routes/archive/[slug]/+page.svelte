@@ -3,7 +3,7 @@
     import type { ArchiveEntry } from "#lib/types/ArchiveEntry.js";
     import TableOfContents from "#lib/components/TableOfContents/TableOfContents.svelte";
 
-    let { data } = $props<{ data: { entry: ArchiveEntry } }>();
+    let { data }: { data: { entry: ArchiveEntry } } = $props();
 
     const posts = import.meta.glob("/src/content/entries/*.md", {
         eager: true,
