@@ -30,6 +30,7 @@
 			--accent: #c71b00;
 			--scrollbar-thumb: rgba(0, 0, 0, 0.3);
 			--scrollbar-track: transparent;
+			--text-indent: 1.5rem;
 		}
 
 		@media (prefers-color-scheme: dark) {
@@ -62,29 +63,66 @@
 			padding: clamp(2rem, 5vw, 3rem) 450px;
 			display: flex;
 			flex-direction: column;
-			gap: 1rem;
+			gap: 0.25rem;
 			flex: 1;
 		}
 
-		p {
+		:where(.content) p {
 			line-height: 1.5rem;
+			text-indent: var(--text-indent);
 		}
 
-		ul {
+		:where(.content) ul,
+		:where(.content) ol {
 			display: flex;
 			flex-direction: column;
 			gap: 0.5rem;
 			margin: 0;
-			padding-left: 1rem;
+			padding-left: 0;
 		}
 
-		li {
+		:where(.content) ul > li {
+			position: relative;
 			line-height: 1.5rem;
-			list-style-type: square;
+			list-style: none;
+			padding-left: calc(var(--text-indent) + 0.75rem);
 		}
 
-		li::marker {
+		:where(.content) ul > li::before {
+			content: "";
+			position: absolute;
+			left: var(--text-indent);
+			top: 0.575rem;
+			width: 0.35rem;
+			height: 0.35rem;
+			background-color: var(--accent);
+		}
+
+		:where(.content) ol {
+			padding-left: calc(var(--text-indent) + 1.1rem);
+		}
+
+		:where(.content) ol > li {
+			line-height: 1.5rem;
+			list-style-type: decimal;
+		}
+
+		:where(.content) ol > li::marker {
 			color: var(--accent);
+		}
+
+		:where(.content) li p {
+			text-indent: 0;
+		}
+
+		:where(.content) li > :is(p, blockquote) + :is(p, blockquote),
+		:where(.content) blockquote > p + p {
+			margin-top: 0.5rem;
+		}
+
+		:where(.content) li > ul,
+		:where(.content) li > ol {
+			margin-top: 0.5rem;
 		}
 
 		pre {

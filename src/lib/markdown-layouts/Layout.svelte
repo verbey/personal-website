@@ -16,7 +16,7 @@
     .markdownContent {
         display: flex;
         flex-direction: column;
-        gap: 1.5rem;
+        gap: 0.25rem;
     }
 
     .markdownContent :global(blockquote) {

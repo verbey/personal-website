@@ -60,12 +60,12 @@
         display: flex;
         flex-direction: column;
         gap: 0.5rem;
-        padding-left: 0;
+        padding-left: var(--text-indent);
     }
 
     li {
         position: relative;
-        padding-left: 1.25rem;
+        padding-left: 0.95rem;
         list-style: none;
         animation: emerge 450ms ease-out both;
         animation-delay: calc(var(--entry-index) * 55ms);
@@ -73,10 +73,11 @@
 
     li::before {
         position: absolute;
-        top: 0.65rem;
-        left: 0.2rem;
+        top: 0.55rem;
+        left: 0.05rem;
         width: 0.45rem;
         height: 0.45rem;
+        background-color: transparent;
         border: 1px solid var(--accent);
         content: "";
         transform: rotate(45deg);
@@ -87,11 +88,12 @@
 
     li.subheading {
         margin-left: 1rem;
-        padding-left: 1rem;
+        padding-left: 0.8rem;
         font-size: 0.92em;
     }
 
     li.subheading::before {
+        top: 0.62rem;
         width: 0.3rem;
         height: 0.3rem;
         border-color: var(--secondary);

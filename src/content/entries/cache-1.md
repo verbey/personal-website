@@ -41,6 +41,7 @@ Why, hello! It's the first edition of a new series on this blog. It will serve a
 	The points raised are spot on. Nevertheless, I find it funny how the dream agent described is just an SWE... An LLM can generate code en masse, yet even top harnesses plan poorly, don't produce diagrams (unless explicitly asked) etc — everything that an experienced dev does without guidance from upper management.
 	
 * [Radxa's Q8B has 2x the performance and expansion of the Pi 5 - Jeff Geerling](https://www.jeffgeerling.com/blog/2026/radxa-q8b-double-pi-5)
+
 	I don't have anything against SBCs, but those prices are befuddling: for that price, you can *easily* grab a used mini PC that might not have an NPU and two 2.5 Gbit Ethernet ports but will totally crush the SBC when it comes to CPU, available USB, HDMI/DP ports etc.
 
 ## Fun

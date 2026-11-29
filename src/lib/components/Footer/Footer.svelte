@@ -25,5 +25,6 @@
     .footerText {
         padding: 0.4rem 0 0.2rem 0;
         text-wrap: nowrap;
+        text-indent: 0;
     }
 </style>

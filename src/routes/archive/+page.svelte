@@ -53,6 +53,7 @@
 <style>
     .archiveEntryDescription {
         margin: 0;
+        text-indent: 0;
     }
 
     .archiveYearTitle {
