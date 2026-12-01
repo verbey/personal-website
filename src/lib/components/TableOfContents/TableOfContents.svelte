@@ -2,21 +2,26 @@
     import type { TOCEntry } from "#lib/types/TOCEntry.js";
     import Link from "#lib/components/elements/Link.svelte";
 
-    let { entries }: { entries: TOCEntry[] } = $props();
+    let {
+        entries,
+        eyebrow = "The map within",
+        heading = "Contents",
+    }: {
+        entries: TOCEntry[];
+        eyebrow?: string;
+        heading?: string;
+    } = $props();
 </script>
 
 {#if entries.length > 0}
-    <nav class="tableOfContents" aria-label="Table of contents">
+    <nav class="tableOfContents" aria-label={heading}>
         <div class="heading">
-            <span class="eyebrow">The map within</span>
-            <h2 class="visuallyHidden">Contents</h2>
+            <span class="eyebrow">{eyebrow}</span>
+            <h2 class="visuallyHidden">{heading}</h2>
         </div>
         <ul>
-            {#each entries as entry, index (entry.id)}
-                <li
-                    class:subheading={entry.level === 3}
-                    style={`--entry-index: ${index};`}
-                >
+            {#each entries as entry (entry.id)}
+                <li class:subheading={entry.level === 3}>
                     <Link href={`#${entry.id}`}>{entry.label}</Link>
                 </li>
             {/each}
@@ -68,7 +73,7 @@
         padding-left: 0.95rem;
         list-style: none;
         animation: emerge 450ms ease-out both;
-        animation-delay: calc(var(--entry-index) * 55ms);
+        animation-delay: calc((sibling-index() - 1) * 55ms);
     }
 
     li::before {
