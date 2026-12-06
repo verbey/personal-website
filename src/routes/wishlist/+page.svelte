@@ -16,15 +16,15 @@
 </script>
 
 <svelte:head>
-	<title>Список бажань</title>
+	<title>Вішліст</title>
 </svelte:head>
 
-<h1 class="pageTitle">Список бажань</h1>
+<h1 class="pageTitle">Вішліст</h1>
 
 {#if data.entries.length > 0}
 	<TableOfContents
 		entries={data.tocEntries}
-		eyebrow="Перелік бажань"
+		eyebrow="Список"
 		heading="Зміст"
 	/>
 
@@ -32,7 +32,7 @@
 		items={data.entries}
 		getKey={(entry) => entry.id}
 		getSlideId={(entry) => entry.id}
-		ariaLabel="Бажані речі"
+		ariaLabel="Бажання на подарунки"
 		prevLabel="Попередній запис"
 		nextLabel="Наступний запис"
 	>
