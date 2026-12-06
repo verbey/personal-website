@@ -12,7 +12,7 @@ function slugify(text: string): string {
 }
 
 export const load = async () => {
-	const rawEntries = wishlistData as WishlistEntry[];
+	const rawEntries: WishlistEntry[] = wishlistData;
 
 	const entries = rawEntries.map((entry) => ({
 		...entry,

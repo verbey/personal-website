@@ -1,12 +1,12 @@
 <script lang="ts">
-	import type { WishlistEntry } from '#lib/types/WishlistEntry.js';
-	import type { TOCEntry } from '#lib/types/TOCEntry.js';
-	import TableOfContents from '#lib/components/TableOfContents/TableOfContents.svelte';
-	import Carousel from '#lib/components/Carousel/Carousel.svelte';
-	import Link from '#lib/components/elements/Link.svelte';
+	import type { WishlistEntry } from "#lib/types/WishlistEntry.js";
+	import type { TOCEntry } from "#lib/types/TOCEntry.js";
+	import TableOfContents from "#lib/components/TableOfContents/TableOfContents.svelte";
+	import Carousel from "#lib/components/Carousel/Carousel.svelte";
+	import Link from "#lib/components/elements/Link.svelte";
 
 	let {
-		data
+		data,
 	}: {
 		data: {
 			entries: (WishlistEntry & { id: string })[];
@@ -15,7 +15,7 @@
 	} = $props();
 
 	function formatPrice(price: number): string {
-		return price.toLocaleString('uk-UA') + ' ₴';
+		return price.toLocaleString("uk-UA") + " ₴";
 	}
 </script>
 
@@ -47,18 +47,26 @@
 				</div>
 				<div class="cardBody">
 					<h2 class="cardTitle">
-						<Link href={entry.url}>{entry.title}</Link>
+						{#if entry.url}
+							<Link href={entry.url}>{entry.title}</Link>
+						{:else}
+							{entry.title}
+						{/if}
 					</h2>
 					{#if entry.description}
 						<p class="cardDescription">{entry.description}</p>
 					{/if}
-					<p class="cardPrice">
-						<span class="priceLabel">Бажана ціна:</span>
-						{formatPrice(entry['bargain-price'])}
-					</p>
-					{#if entry['store-url']}
+					{#if entry["bargain-price"] != null}
+						<p class="cardPrice">
+							<span class="priceLabel">Хороша ціна:</span>
+							{formatPrice(entry["bargain-price"])}
+						</p>
+					{/if}
+					{#if entry["store-url"]}
 						<p class="cardStore">
-							<Link href={entry['store-url']}>Перейти до магазину</Link>
+							<Link href={entry["store-url"]}>
+								Перейти до магазину
+							</Link>
 						</p>
 					{/if}
 				</div>
