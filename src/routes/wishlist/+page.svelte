@@ -120,23 +120,12 @@
 		font-size: 1.5rem;
 	}
 
-	.cardDescription {
+	.cardDescription,
+	.priceLabel,
+	.cardPrice {
 		font-size: 1.05rem;
 		text-indent: 0;
 		color: color-mix(in srgb, var(--text), transparent 20%);
-	}
-
-	.cardPrice {
-		font-size: 1.2rem;
-		font-weight: bold;
-		text-indent: 0;
-		margin-top: auto;
-	}
-
-	.priceLabel {
-		font-weight: normal;
-		font-size: 0.95rem;
-		color: color-mix(in srgb, var(--text), transparent 35%);
 	}
 
 	.cardStore {
@@ -158,12 +147,9 @@
 			font-size: 1.35rem;
 		}
 
-		.cardDescription {
-			font-size: 1rem;
-		}
-
+		.cardDescription,
 		.cardPrice {
-			font-size: 1.1rem;
+			font-size: 1rem;
 		}
 	}
 
@@ -182,15 +168,12 @@
 			font-size: 1.2rem;
 		}
 
-		.cardDescription {
+		.cardDescription,
+		.priceLabel,
+		.cardPrice {
 			font-size: 0.95rem;
 		}
 
-		.cardPrice {
-			font-size: 1.05rem;
-		}
-
-		.priceLabel,
 		.cardStore {
 			font-size: 0.9rem;
 		}
@@ -210,15 +193,12 @@
 			font-size: 1.1rem;
 		}
 
-		.cardDescription {
+		.cardDescription,
+		.priceLabel,
+		.cardPrice {
 			font-size: 0.9rem;
 		}
 
-		.cardPrice {
-			font-size: 1rem;
-		}
-
-		.priceLabel,
 		.cardStore {
 			font-size: 0.85rem;
 		}
@@ -237,12 +217,9 @@
 			font-size: 1rem;
 		}
 
-		.cardDescription {
-			font-size: 0.85rem;
-		}
-
+		.cardDescription,
 		.cardPrice {
-			font-size: 0.95rem;
+			font-size: 0.85rem;
 		}
 	}
 </style>
