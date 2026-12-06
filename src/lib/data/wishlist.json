@@ -1,0 +1,70 @@
+[
+	{
+		"title": "AKG Lyra",
+		"url": "https://example.com/product",
+		"img": "/wishlist/lyra.webp",
+		"store-url": "https://ek.ua/ua/AKG-C44-USB.htm",
+		"description": "Якісний мікрофон з ретро дизайном. Колись я обов'язково почну свій подкаст, і він мені в цьому допоможе, а до того часу буду його використовувати для голосових чатів.",
+		"bargain-price": 5000
+	},
+	{
+		"title": "Moondrop GM01 Pro Black",
+		"url": "https://www.pragmaticaudio.com/reviews/2026/09/moondrop-gm01-pro/",
+		"img": "/wishlist/moondrop-gm01.webp",
+		"store-url": "https://www.aliexpress.com/item/1005013243343638.html",
+		"description": "Бездротові навушники з дуже хорошим звуком за приємну ціну від китайського бренду, який і звук якісно робить, і не забуває про відмінний дизайн. Не мають фіч типу LDAC, чи ANC, але першою я не користуюся, а друга не актуальна, бо я планую використовувати ці навушники вдома.",
+		"bargain-price": 3600
+	},
+	{
+		"title": "ThinkPad USB-C Wireless Compact Mouse",
+		"url": "https://www.lenovo.com/us/en/p/accessories-and-software/keyboards-and-mice/mice/4y51d20848",
+		"img": "/wishlist/thinkpad-mouse.webp",
+		"description": "Сінкпадна мишка! Виглядає дуже класно, я би хотів свою стару поставити а вдома, а як основну використовувати цю. Не беріть її за ціною вищою, ніж я тут вказав - ціни по 1000+ на розетці це жах.",
+		"bargain-price": 800
+	},
+	{
+		"title": "Lenovo ThinkPad TrackPoint Keyboard (будь-яка з trackpoint і ножничними клавішами)",
+		"url": "https://www.pcmag.com/reviews/lenovo-thinkpad-trackpoint-keyboard-ii",
+		"img": "/wishlist/thinkpad-keyboard.webp",
+		"description": "Клавіатура з TrackPoint і цим все сказано. Брати лише б/у в хорошому стані, бо на нові неадекватні ціни."
+	},
+	{
+		"title": "CMF Speaker M (Black)",
+		"url": "https://intl.nothing.tech/products/cmf-speaker-m",
+		"img": "/wishlist/cmf-speaker-m.webp",
+		"store-url": "https://store.example.com/product",
+		"description": "Іноді хочеться послухати щось на колонках, тому чому б і ні. Як завжди, вибираю лише продукти з душею, а не корпоративний слоп.",
+		"bargain-price": 7000
+	},
+	{
+		"title": "Блок із зарядками",
+		"url": "https://www.rocoren.com/product/145.html",
+		"img": "/wishlist/multi-port-charger.webp",
+		"store-url": "https://www.aliexpress.com/item/1005009407183147.html",
+		"description": "Тому що я викупив, що замість 3 окремих блочків для е-книги, ноутбука та телефона, можна брати з собою тільки 1. Можете брати альтернативні опції (хоча б на 2 USB-C і 2 USB-A порти).",
+		"bargain-price": 500
+	},
+	{
+		"title": "Павербанк Anker Zolo",
+		"img": "/wishlist/powerbank.webp",
+		"store-url": "https://hotline.ua/ua/mobile-universalnye-batarei/anker-10000mah-225w-white-a110dh21/",
+		"description": "Павербанк від вивіреної контори з pass-through зарядкою. Додаткові бали, якщо знайдете за аналогічну ціну більшу місткість.",
+		"bargain-price": 1000
+	},
+	{
+		"title": "Жорсткі диски (HDD).",
+		"img": "/wishlist/hdd.webp",
+		"description": "Лише 3.5\", SATA. Швидкість обертів не важлива. Об'єм 500 Гб, 1 Тб або великоємні від 4 Гб. Уникайте Seagate, беріть лише Western Digital або Toshiba. Набагто вигідніше шукати б/у в хорошому стані."
+	},
+	{
+		"title": "Чай (будь-який не супермаркетний, або Twinings)",
+		"img": "/wishlist/tea.webp",
+		"description": "Люблю пробувати різні сорти, тому прийму все, що здасться вам цікавим."
+	},
+	{
+		"title": "Набір для чайної церемонії",
+		"img": "/wishlist/tea-ceremony-set.webp",
+		"description": "Не маю особливих преференцій, але не беріть набір для матчі, і уникайте шлаку за 700 гривень з розетки, який почне розклеюватись після декількох використань.",
+		"bargain-price": 2500
+	}
+]
