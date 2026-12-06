@@ -30,10 +30,6 @@
 {/if}
 
 <style>
-    .tableOfContents {
-        transform: rotate(-0.35deg);
-    }
-
     .heading {
         display: flex;
         align-items: baseline;
@@ -54,7 +50,7 @@
     }
 
     .eyebrow {
-        color: color-mix(in srgb, var(--text), transparent 35%);
+        color: var(--text);
         font-size: 0.8rem;
         letter-spacing: 0.1rem;
         text-transform: uppercase;
@@ -72,7 +68,7 @@
         position: relative;
         padding-left: 0.95rem;
         list-style: none;
-        animation: emerge 450ms ease-out both;
+        animation: emerge 450ms ease-out backwards;
         animation-delay: calc((sibling-index() - 1) * 55ms);
     }
 
@@ -104,22 +100,6 @@
         border-color: var(--secondary);
     }
 
-    li :global(a) {
-        display: inline-block;
-        padding: 0 2px;
-        color: var(--text);
-        text-decoration: none;
-        transition:
-            color 180ms ease,
-            transform 180ms ease;
-    }
-
-    li :global(a:hover),
-    li :global(a:focus-visible) {
-        color: var(--accent);
-        transform: translateX(0.2rem);
-    }
-
     li:hover::before,
     li:focus-within::before {
         background-color: var(--accent);
@@ -143,7 +123,6 @@
             animation: none;
         }
 
-        li :global(a),
         li::before {
             transition: none;
         }
