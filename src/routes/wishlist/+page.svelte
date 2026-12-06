@@ -13,10 +13,6 @@
 			tocEntries: TOCEntry[];
 		};
 	} = $props();
-
-	function formatPrice(price: number): string {
-		return price.toLocaleString("uk-UA") + " ₴";
-	}
 </script>
 
 <svelte:head>
@@ -59,7 +55,7 @@
 					{#if entry["bargain-price"] != null}
 						<p class="cardPrice">
 							<span class="priceLabel">Хороша ціна:</span>
-							{formatPrice(entry["bargain-price"])}
+							{entry["bargain-price"] + "₴"}
 						</p>
 					{/if}
 					{#if entry["store-url"]}
