@@ -1,6 +1,7 @@
 <script lang="ts">
     import type { ArchiveEntry } from "#lib/types/ArchiveEntry.js";
     import TableOfContents from "#lib/components/TableOfContents/TableOfContents.svelte";
+    import Info from "#lib/components/elements/Info.svelte";
     import { posts } from "virtual:archive-entries";
 
     let { data }: { data: { entry: ArchiveEntry } } = $props();
@@ -53,13 +54,12 @@
         {/if}
     </header>
     {#if isPublicDraft}
-        <aside class="draftBanner" role="note" aria-label="Draft notice">
-            <p class="draftBannerLabel">Work in progress</p>
-            <p class="draftBannerText">
+        <Info label="Work in progress" ariaLabel="Draft notice">
+            <p>
                 This post is a public draft. Thoughts may be incomplete,
                 unpolished, or change substantially before publication.
             </p>
-        </aside>
+        </Info>
     {/if}
     <div class="entryBody">
         <TableOfContents entries={data.entry.tableOfContents} />
@@ -84,31 +84,6 @@
     }
 
     .entryMeta {
-        margin: 0;
-        text-indent: 0;
-    }
-
-    .draftBanner {
-        padding: 1rem;
-        background: linear-gradient(
-            to right,
-            transparent 0%,
-            var(--secondary) 1%,
-            var(--secondary) 99%,
-            transparent 100%
-        );
-    }
-
-    .draftBannerLabel {
-        margin: 0 0 0.25rem 0;
-        text-indent: 0;
-        font-size: 0.8rem;
-        letter-spacing: 0.1rem;
-        text-transform: uppercase;
-        color: var(--text);
-    }
-
-    .draftBannerText {
         margin: 0;
         text-indent: 0;
     }
