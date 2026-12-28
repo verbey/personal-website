@@ -4,8 +4,9 @@ interface ArchiveEntryFrontmatter {
     title: string;
     description: string;
     date: string | Date;
+    updated?: string | Date;
     tags?: string[];
-    draft?: boolean;
+    draft?: false | 'private' | 'public';
     'rss-club'?: boolean;
     [key: string]: any;
 }

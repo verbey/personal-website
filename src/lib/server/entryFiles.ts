@@ -22,7 +22,19 @@ export async function readPublishedEntryFiles(): Promise<ParsedEntryFile[]> {
                 const raw = await readFile(filePath, 'utf8');
                 const { data, content } = matter(raw);
 
-                if (data.draft === true) {
+                const draft = data.draft;
+                if (
+                    draft !== undefined &&
+                    draft !== false &&
+                    draft !== 'private' &&
+                    draft !== 'public'
+                ) {
+                    throw new Error(
+                        `Invalid "draft" value (${JSON.stringify(draft)}) in ${file}. Expected false, "private", or "public".`
+                    );
+                }
+
+                if (draft === 'private') {
                     return null;
                 }
 

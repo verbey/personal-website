@@ -12,7 +12,7 @@ const VIRTUAL_ARCHIVE_ID = 'virtual:archive-entries';
 const RESOLVED_VIRTUAL_ARCHIVE_ID = `\0${VIRTUAL_ARCHIVE_ID}`;
 
 /**
- * Exposes a virtual map of published (non-draft) markdown entries so drafts never enter Vite bundles.
+ * Exposes a virtual map of non-private markdown entries (excluding `draft: 'private'`) so private drafts never enter Vite bundles.
  */
 function publishedArchiveEntriesPlugin(): Plugin {
 	return {
