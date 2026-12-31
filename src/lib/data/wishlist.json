@@ -19,7 +19,7 @@
 		"title": "ThinkPad USB-C Wireless Compact Mouse",
 		"url": "https://www.lenovo.com/us/en/p/accessories-and-software/keyboards-and-mice/mice/4y51d20848",
 		"img": "/wishlist/thinkpad-mouse.webp",
-		"description": "Сінкпадна мишка! Виглядає дуже класно, я би хотів свою стару поставити а вдома, а як основну використовувати цю. Не беріть її за ціною вищою, ніж я тут вказав - ціни по 1000+ на розетці це жах.",
+		"description": "Сінкпадна мишка! Виглядає дуже класно, я би хотів свою стару поставити вдома, а як основну використовувати цю. Не беріть її за ціною вищою, ніж я тут вказав - ціни по 1000+ на розетці це жах.",
 		"bargain-price": 800
 	},
 	{
@@ -42,14 +42,14 @@
 		"img": "/wishlist/multi-port-charger.webp",
 		"store-url": "https://www.aliexpress.com/item/1005009407183147.html",
 		"description": "Тому що я викупив, що замість 3 окремих блочків для е-книги, ноутбука та телефона, можна брати з собою тільки 1. Можете брати альтернативні опції (хоча б на 2 USB-C і 2 USB-A порти).",
-		"bargain-price": 500
+		"bargain-price": 700
 	},
 	{
 		"title": "Павербанк Anker Zolo",
 		"img": "/wishlist/powerbank.webp",
 		"store-url": "https://hotline.ua/ua/mobile-universalnye-batarei/anker-10000mah-225w-white-a110dh21/",
 		"description": "Павербанк від вивіреної контори з pass-through зарядкою. Додаткові бали, якщо знайдете за аналогічну ціну більшу місткість.",
-		"bargain-price": 1000
+		"bargain-price": 1500
 	},
 	{
 		"title": "Жорсткі диски (HDD).",
@@ -66,5 +66,17 @@
 		"img": "/wishlist/tea-ceremony-set.webp",
 		"description": "Не маю особливих преференцій, але не беріть набір для матчі, і уникайте шлаку за 700 гривень з розетки, який почне розклеюватись після декількох використань.",
 		"bargain-price": 2500
+	},
+	{
+		"title": "Футболка з принтом BIOS",
+		"img": "/wishlist/bios-tshirt.webp",
+		"description": "Футболка для задротів.",
+		"store-url": "https://printfamily.com.ua/product/futbolka-bios-iii"
+	},
+	{
+		"title": "USB tester",
+		"img": "/wishlist/usb-tester.webp",
+		"description": "USB тестер для вимірювання напруги та струму. Можна взяти будь-який інший, головне щоб був дисплей, male порти на type A і type C, а також аналогічні female порти.",
+		"store-url": "https://www.aliexpress.com/item/1005013668138889.html"
 	}
 ]
